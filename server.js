@@ -4,6 +4,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 
 import projectRoutes from "./routes/projectRoute.js";
+import productRoute from "./routes/productRoute.js";
 import authRoutes from "./routes/UserRoute.js";
 import categoryRoutes from "./routes/categoryRoutes.js";
 import publicationRoutes from "./routes/publicationRouter.js";
@@ -129,6 +130,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/projects", projectRoutes);
+app.use("/api/products", productRoute);
 app.use("/api/auth", authRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/publications", publicationRoutes);
